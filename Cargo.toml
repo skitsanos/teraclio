@@ -36,5 +36,5 @@ uuid = { version = "1.29.3", features = ["v4"] }
 notify = "9.0.0"
 
 # Input format support
-noyalib = { version = "0.0.64", features = ["compat-serde-yaml"] }
+noyalib = { version = "0.0.65", features = ["compat-serde-yaml"] }
 toml = "1.2.3"
